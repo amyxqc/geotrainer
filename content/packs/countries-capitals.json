@@ -1,0 +1,72 @@
+{
+  "pack": "countries-capitals",
+  "license": "CC-BY-SA-4.0",
+  "cards": [
+    {
+      "id": "cap-br",
+      "type": "drill",
+      "mode": "blind-map",
+      "region": "BR",
+      "prompt": "Locate the capital of Brazil.",
+      "answer": { "name": "Brasília", "lat": -15.79, "lng": -47.88 },
+      "tolerance_km": 250,
+      "source": "https://www.wikidata.org/wiki/Q2844",
+      "confidence": "reviewed"
+    },
+    {
+      "id": "cap-pe",
+      "type": "drill",
+      "mode": "blind-map",
+      "region": "PE",
+      "prompt": "Locate the capital of Peru.",
+      "answer": { "name": "Lima", "lat": -12.06, "lng": -77.04 },
+      "tolerance_km": 250,
+      "source": "https://www.wikidata.org/wiki/Q2868",
+      "confidence": "reviewed"
+    },
+    {
+      "id": "cap-au",
+      "type": "drill",
+      "mode": "blind-map",
+      "region": "AU",
+      "prompt": "Locate the capital of Australia.",
+      "answer": { "name": "Canberra", "lat": -35.28, "lng": 149.13 },
+      "tolerance_km": 250,
+      "source": "https://www.wikidata.org/wiki/Q3114",
+      "confidence": "reviewed"
+    },
+    {
+      "id": "cap-ke",
+      "type": "drill",
+      "mode": "blind-map",
+      "region": "KE",
+      "prompt": "Locate the capital of Kenya.",
+      "answer": { "name": "Nairobi", "lat": -1.29, "lng": 36.82 },
+      "tolerance_km": 250,
+      "source": "https://www.wikidata.org/wiki/Q3870",
+      "confidence": "reviewed"
+    },
+    {
+      "id": "mc-cap-au",
+      "type": "drill",
+      "mode": "multiple-choice",
+      "region": "AU",
+      "prompt": "Which city is the capital of Australia?",
+      "answer": { "name": "Canberra" },
+      "choices": ["Sydney", "Melbourne", "Canberra", "Perth"],
+      "source": "https://www.wikidata.org/wiki/Q3114",
+      "confidence": "reviewed"
+    },
+    {
+      "id": "mc-cap-br",
+      "type": "drill",
+      "mode": "multiple-choice",
+      "region": "BR",
+      "prompt": "Which city is the capital of Brazil?",
+      "answer": { "name": "Brasília" },
+      "choices": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
+      "source": "https://www.wikidata.org/wiki/Q2844",
+      "confidence": "reviewed"
+    }
+  ]
+}

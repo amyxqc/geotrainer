@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+.vite/
+coverage/
+
+# raw geo source (fetched by build-geo; only the simplified asset is committed)
+scripts/data/
+
+# tsc -b incremental build info
+tsconfig.tsbuildinfo
