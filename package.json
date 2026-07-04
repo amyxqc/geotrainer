@@ -12,7 +12,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "validate:packs": "tsx scripts/validate-packs.ts"
+    "validate:packs": "tsx scripts/validate-packs.ts",
+    "build:geo": "tsx scripts/build-geo.ts"
   },
   "dependencies": {
     "@turf/boolean-point-in-polygon": "^7.2.0",
