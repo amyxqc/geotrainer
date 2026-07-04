@@ -1,0 +1,82 @@
+{
+  "pack": "road-meta-101",
+  "license": "CC-BY-SA-4.0",
+  "cards": [
+    {
+      "id": "ke-road-meta",
+      "type": "meta",
+      "region": "KE",
+      "zone": null,
+      "skill": "road-infrastructure",
+      "title": "Kenya road tells",
+      "tells": [
+        {
+          "text": "Broken yellow centre line with solid yellow edge lines on main rural roads.",
+          "how_to_spot": "Check the paint: Kenya pairs a dashed yellow centre with continuous yellow edges, unlike the white lines common further south.",
+          "source": "https://www.plonkit.net/kenya",
+          "image": null,
+          "confidence": "reviewed"
+        },
+        {
+          "text": "Left-hand traffic (drive on the left), a British colonial inheritance.",
+          "how_to_spot": "Look at which side parked cars face and where the Google car sits in its lane.",
+          "source": "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+          "image": null,
+          "confidence": "reviewed"
+        },
+        {
+          "text": "Deep red-orange lateritic soil beside the road in much of the highlands.",
+          "how_to_spot": "Scan the verges and side tracks for rusty red earth, a strong East-Africa cue.",
+          "source": "https://en.wikipedia.org/wiki/Laterite",
+          "image": null,
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "id": "br-bollards",
+      "type": "meta",
+      "region": "BR",
+      "zone": null,
+      "skill": "road-infrastructure",
+      "title": "Brazil bollards",
+      "tells": [
+        {
+          "text": "White roadside bollard with a single reflective red band near the top.",
+          "how_to_spot": "Look at guard posts along rural highways; the lone red band is a Brazil signature.",
+          "source": "https://www.plonkit.net/brazil",
+          "image": null,
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "id": "au-road-meta",
+      "type": "meta",
+      "region": "AU",
+      "zone": null,
+      "skill": "road-infrastructure",
+      "title": "Australia road tells",
+      "tells": [
+        {
+          "text": "White guide posts with a single reflector, left-hand traffic, wide sealed shoulders.",
+          "how_to_spot": "Combine the guide-post reflectors with red desert soil inland for a strong Australia read.",
+          "source": "https://www.plonkit.net/australia",
+          "image": null,
+          "confidence": "reviewed"
+        }
+      ]
+    },
+    {
+      "id": "mc-bollard-br",
+      "type": "drill",
+      "mode": "multiple-choice",
+      "region": "BR",
+      "prompt": "A white bollard with a single reflective red band near the top most points to which country?",
+      "answer": { "name": "Brazil" },
+      "choices": ["Argentina", "Brazil", "Chile", "Peru"],
+      "source": "https://www.plonkit.net/brazil",
+      "confidence": "reviewed"
+    }
+  ]
+}
