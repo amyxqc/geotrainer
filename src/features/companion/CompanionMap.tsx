@@ -6,6 +6,7 @@ import regionData from "../../assets/geo/ne_50m_admin_0.simplified.json";
 import { resolveRegion, type RegionResolution } from "../../core/geo/index.ts";
 import type { PackIndex } from "../../core/packs/index.ts";
 import type { MetaCard } from "../../core/schema/pack.ts";
+import { buildShareLines, downloadBlob, renderShareCardBlob } from "../share/shareCard.ts";
 import { explainRegion } from "./lookup.ts";
 
 // Basemap style with NO external tiles/glyphs: the bundled country polygons are
@@ -98,9 +99,22 @@ export function CompanionMap({ index }: { index: PackIndex }) {
       <div ref={container} style={{ height: 360, borderRadius: 8, overflow: "hidden" }} />
       {selection && (
         <div aria-label="explanation">
-          <h2 style={{ marginBottom: 4 }}>
-            {selection.name} {!selection.exact && <small style={{ color: "#888" }}>(nearest land)</small>}
-          </h2>
+          <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 4 }}>
+            <h2 style={{ margin: 0 }}>
+              {selection.name} {!selection.exact && <small style={{ color: "#888" }}>(nearest land)</small>}
+            </h2>
+            {cards.length > 0 && (
+              <button
+                onClick={async () => {
+                  const lines = buildShareLines(selection.name, cards);
+                  const blob = await renderShareCardBlob(lines);
+                  downloadBlob(blob, `geotrainer-${selection.iso.toLowerCase()}.png`);
+                }}
+              >
+                Share as image
+              </button>
+            )}
+          </div>
           {cards.length === 0 ? (
             <p>
               No pack for {selection.name} yet.{" "}
